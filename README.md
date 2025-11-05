@@ -32,7 +32,7 @@
   <a href="#white_check_mark-requirements">Requirements</a> &#xa0; | &#xa0;
   <a href="#checkered_flag-starting">Starting</a> &#xa0; | &#xa0;
   <a href="#memo-license">License</a> &#xa0; | &#xa0;
-  <a href="https://github.comsamurai71" target="_blank">Author</a>
+  <a href="https://github.com/samurai71" target="_blank">Author</a>
 </p>
 
 <br>
@@ -43,7 +43,7 @@ NextJs app with shadcn and I am creating a testimonial system.
 
 ## :sparkles: Features ##
 
-:heavy_check_mark:NextJs 16;\
+:heavy_check_mark: NextJs 16;\
 :heavy_check_mark: Shadcn;\
 :heavy_check_mark: Feature 3;
 
@@ -55,6 +55,7 @@ The following tools were used in this project:
 - [Node.js](https://nodejs.org/en/)
 - [Next](https://nextjs.org/)
 - [TypeScript](https://www.typescriptlang.org/)
+- [Shadcn](https://ui.shadcn.com/)
 
 ## :white_check_mark: Requirements ##
 
