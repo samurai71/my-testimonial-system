@@ -2,19 +2,19 @@
 <h1 align="center">My Testimonial System</h1>
 
 <p align="center">
-  <img alt="Github top language" src="https://img.shields.io/github/languages/topsamurai71/my-testimonial-system?color=56BEB8">
+  <img alt="Github top language" src="https://img.shields.io/github/languages/samurai71/my-testimonial-system?color=56BEB8">
 
-  <img alt="Github language count" src="https://img.shields.io/github/languages/countsamurai71/my-testimonial-system?color=56BEB8">
+  <img alt="Github language count" src="https://img.shields.io/github/languages/samurai71/my-testimonial-system?color=56BEB8">
 
-  <img alt="Repository size" src="https://img.shields.io/github/repo-sizesamurai71/my-testimonial-system?color=56BEB8">
+  <img alt="Repository size" src="https://img.shields.io/github/samurai71/my-testimonial-system?color=56BEB8">
 
-  <img alt="License" src="https://img.shields.io/github/licensesamurai71/my-testimonial-system?color=56BEB8">
+  <img alt="License" src="https://img.shields.io/github/samurai71/my-testimonial-system?color=56BEB8">
 
-  <img alt="Github issues" src="https://img.shields.io/github/issuessamurai71/my-testimonial-system?color=56BEB8" />
+  <img alt="Github issues" src="https://img.shields.io/github/samurai71/my-testimonial-system?color=56BEB8" />
 
-  <img alt="Github forks" src="https://img.shields.io/github/forkssamurai71/my-testimonial-system?color=56BEB8" />
+  <img alt="Github forks" src="https://img.shields.io/github/samurai71/my-testimonial-system?color=56BEB8" />
 
-  <img alt="Github stars" src="https://img.shields.io/github/starssamurai71/my-testimonial-system?color=56BEB8" />
+  <img alt="Github stars" src="https://img.shields.io/github/samurai71/my-testimonial-system?color=56BEB8" />
 </p>
 
 <!-- Status -->
